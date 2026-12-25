@@ -2,7 +2,7 @@
 
 给 [DeepSeek Harness](https://github.com/deepseek-ai)（DSH）桌面端用的 Agent 预设管理插件：在会话中途切换预设、按预设注入工具引导、管理子代理可用的预设，并支持预设包的导入导出。仓库同时附带一个开箱可用的预设 **「标准模式·加强版」**。
 
-> 适用版本：DSH `0.2.1`（desktop profile，`~/.dsh/profiles/desktop`）。
+> 适用版本：DSH `0.2.1` ~ `0.3.0`（desktop profile，`~/.dsh/profiles/desktop`）。
 
 ## 功能
 
@@ -32,7 +32,7 @@
 > npm 上有一个同名但完全无关的包（他人的 "Preset doctor"，latest 0.6.0）。在 DSH 的安装框里
 > 输入裸名字会从 npm 装到那个包，表现为「装完既没有『标准模式·加强版』预设，也没有预设选择器」。
 > 本插件**没有发布到 npm**，请始终使用下面的完整地址（本地路径 / tgz URL / 仓库 URL）。
-> 判断装对没有：看插件版本是不是 `1.0.0`。
+> 判断装对没有：看插件版本是不是 `1.0.1`。
 
 ### 方式一：插件市场（推荐）
 
@@ -52,15 +52,15 @@ https://raw.githubusercontent.com/L-Shy-P/dsh-preset-manager/main/index.json
 
 ### 方式二：离线压缩包（分享给别人用这个）
 
-`dsh-preset-manager-1.0.0.zip` 解压后：
+`dsh-preset-manager-1.0.1.zip` 解压后：
 
 ```
-dsh-preset-manager-1.0.0/
+dsh-preset-manager-1.0.1/
 ├── 安装(双击这里).cmd       ← Windows 双击安装
 ├── 卸载.cmd                 ← Windows 双击卸载
 ├── 使用说明.md              ← 给完全没接触过的人看的步骤
 ├── install.mjs              ← 安装器本体（macOS/Linux 用 node install.mjs）
-├── dsh-preset-manager-1.0.0.tgz  ← 也可以喂给 DSH 的「安装第三方插件」
+├── dsh-preset-manager-1.0.1.tgz  ← 也可以喂给 DSH 的「安装第三方插件」
 └── package/                 ← 插件包本体（DSH 里填这个目录的绝对路径也能装）
 ```
 
