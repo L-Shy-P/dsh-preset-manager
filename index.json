@@ -34,12 +34,12 @@
       },
       "versions": [
         {
-          "version": "1.0.0",
-          "publishTimestamp": 1793395798,
+          "version": "1.0.1",
+          "publishTimestamp": 1798183381,
           "source": {
             "type": "git",
             "url": "https://github.com/L-Shy-P/dsh-preset-manager",
-            "commit": "cd02259c9dd5470ba4431b76cc204707ece013e3"
+            "commit": "a1b193a3b23bf8e8c0ab110597d4253976f9b452"
           },
           "engines": {
             "dsh": ">=0.2.1-rc.2"
